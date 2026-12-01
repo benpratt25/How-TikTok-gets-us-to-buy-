@@ -1,0 +1,11 @@
+HOW TIKTOK GETS US TO BUY — BEN PRATT
+
+1. Extract this ZIP. Open the tiktok-template folder in VS Code.
+2. Open index.html in your browser or VS Code Live Preview.
+3. Keep index.html, styles.css, images, and videos together. Video controls work without a build step.
+4. Read the analysis and adjust any wording to match your own interpretation.
+5. Two candidate TikTok links remain listed for the shoes and hoodie. Confirm which original link matches each recording, then remove the unused candidate from Sources. The recordings themselves are already playable.
+6. Upload the whole folder to your class hosting location and test its public URL. Add it to the Final Project section of your existing course portfolio. A localhost address cannot be submitted.
+7. Submit the showcase project link and portfolio URL in their separate Canvas assignments. Complete and upload the self-grading rubric PDF separately.
+
+The site includes original on-screen captions and readable written analysis. Videos do not autoplay. No external fonts, scripts, or frameworks are required.
